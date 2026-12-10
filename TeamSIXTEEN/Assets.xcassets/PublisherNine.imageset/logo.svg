@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 554">
+  <g fill="#000">
+    <circle cx="75" cy="75" r="75"/><circle cx="290" cy="75" r="75"/><circle cx="505" cy="75" r="75"/>
+    <circle cx="75" cy="277" r="75"/><circle cx="290" cy="277" r="75"/><circle cx="505" cy="277" r="75"/>
+    <circle cx="75" cy="479" r="75"/><circle cx="290" cy="479" r="75"/><circle cx="505" cy="479" r="75"/>
+    <path fill-rule="evenodd" d="M710 0H1135Q1200 0 1200 65V489Q1200 554 1135 554H710C670 554 645 530 645 490S670 426 710 426H1072V339H710Q645 339 645 274V65Q645 0 710 0ZM773 128V217H1072V128Z"/>
+  </g>
+</svg>
