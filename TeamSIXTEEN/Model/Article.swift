@@ -9,6 +9,7 @@ import Foundation
 import AVFoundation
 
 // TUESDAY • DATA MODEL
+// Test push to github
 
 // A model describes ONE thing. Properties describe what we know about it.
 struct Article: Identifiable, Hashable {
